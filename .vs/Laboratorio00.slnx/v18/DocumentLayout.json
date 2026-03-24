@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Asus\\source\\repos\\Laboratorio00\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1FEFE941-D83A-4C79-BA64-72291DDB279D}|Laboratorio00\\Laboratorio00.vcxproj|C:\\Users\\Asus\\source\\repos\\Laboratorio00\\Laboratorio00\\Laboratorio00.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{1FEFE941-D83A-4C79-BA64-72291DDB279D}|Laboratorio00\\Laboratorio00.vcxproj|solutionrelative:Laboratorio00\\Laboratorio00.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Laboratorio00.cpp",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\Laboratorio00\\Laboratorio00\\Laboratorio00.cpp",
+              "RelativeDocumentMoniker": "Laboratorio00\\Laboratorio00.cpp",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\Laboratorio00\\Laboratorio00\\Laboratorio00.cpp",
+              "RelativeToolTip": "Laboratorio00\\Laboratorio00.cpp",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABcAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-23T23:53:39.066Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
